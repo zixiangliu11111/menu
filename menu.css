@@ -40,3 +40,14 @@ a{
     color: white;
     font-size: 17px;    
 }
+
+#b{
+    background-color: gray;
+    border: none;
+    font-weight: bold;
+    border-radius: 70px;
+}
+
+#b:hover{
+    
+}
